@@ -1,0 +1,14 @@
+{
+    "network": {
+        "wifi_ssid": "FactoryFloor_Net",
+        "wifi_pass": "PasskeySuperSecurity123"
+    },
+    "server": {
+        "host": "data.myfactory.com",
+        "port": 8863
+    },
+    "active_sensors": [
+        "Temperature",
+        "Vibration"
+    ]
+}

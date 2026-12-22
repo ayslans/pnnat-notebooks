@@ -1,0 +1,22 @@
+[
+  {
+    "Record": 1,
+    "Temperature": 22.5
+  },
+  {
+    "Record": 2,
+    "Temperature": 23.0
+  },
+  {
+    "Record": 3,
+    "Temperature": 22.8
+  },
+  {
+    "Record": 4,
+    "Temperature": 23.2
+  },
+  {
+    "Record": 5,
+    "Temperature": 22.9
+  }
+]
