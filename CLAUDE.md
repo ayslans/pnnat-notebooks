@@ -1,6 +1,10 @@
 # CLAUDE.md
 
-Repositório de estudo: notebooks Jupyter independentes, sem pacote, sem testes e sem CI. Não crie arquitetura de aplicação aqui.
+Repositório de estudo: notebooks Jupyter independentes, sem pacote e sem testes. Não crie arquitetura de aplicação aqui.
+
+## Automação
+- `.github/workflows/pr-agent.yml`: revisão de PR com PR-Agent (precisa do secret `OPENAI_KEY`; `/review` em comentário pede nova revisão). Mantenha a action fixada por digest e `permissions: {}` no topo.
+- `.github/dependabot.yml`: atualizações semanais de pip e actions. Revise e mescle os PRs de segurança logo que abrirem.
 
 ## Stack
 - Python 3 com Jupyter (`ipykernel`), dependências em `requirements.txt`.
