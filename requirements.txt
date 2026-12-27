@@ -78,4 +78,12 @@ tzlocal==5.4.5
 Unidecode==1.4.0
 urllib3==2.8.0
 wcwidth==0.8.4
-win32_setctime==1.2.0
+win32_setctime==1.2.0; sys_platform == "win32"
+
+# Usados pelos notebooks de ML e visão computacional (sem versão fixada ainda)
+matplotlib
+scikit-learn
+plotly
+opencv-python
+tensorflow
+ultralytics

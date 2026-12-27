@@ -3,3 +3,11 @@ venv*/
 __pycache__/
 .ipynb_checkpoints/
 .env
+
+# Saídas geradas pelos notebooks
+output/
+*.parquet
+*.pt
+runs/
+ciclo_log.txt
+mnist.npz
