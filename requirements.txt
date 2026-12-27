@@ -67,7 +67,7 @@ shellingham==1.5.4
 six==1.17.0
 SQLAlchemy==2.1.6
 stack-data==0.6.3
-tornado==6.5.10
+tornado==6.6.1
 tqdm==4.70.1
 traitlets==5.16.1
 typer==0.24.2
@@ -78,4 +78,12 @@ tzlocal==5.4.5
 Unidecode==1.4.0
 urllib3==2.8.0
 wcwidth==0.8.4
-win32_setctime==1.2.0
+win32_setctime==1.2.0; sys_platform == "win32"
+
+# Usados pelos notebooks de ML e visão computacional (sem versão fixada ainda)
+matplotlib
+scikit-learn
+plotly
+opencv-python
+tensorflow
+ultralytics
