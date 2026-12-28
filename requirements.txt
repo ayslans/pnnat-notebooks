@@ -55,7 +55,7 @@ pydantic_core==2.50.1
 Pygments==2.21.0
 pyreaddbc==2.0.4
 pysus==2.11.7
-python-dateutil==2.8.2
+python-dateutil==4.0.0
 python-dotenv==1.2.4
 pytz==2026.5
 PyYAML==6.0.3
